@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/gitit/compare/v0.2.8...v0.2.9)
+
+## 💚 Continuous Integration
+
+- **release**: enable OIDC trusted publishing with Pantry action ([08a18ea](https://github.com/stacksjs/gitit/commit/08a18ea)) _(by Chris Breuer)_
+
+## Contributors
+
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/gitit/compare/v0.2.7...v0.2.8)
 
 ## Contributors
