@@ -1,3 +1,20 @@
+[Compare changes](https://github.com/stacksjs/gitit/compare/v0.2.6...v0.2.7)
+
+## 🐛 Bug Fixes
+
+- make contributor Git hooks opt-in ([fc231fc](https://github.com/stacksjs/gitit/commit/fc231fc)) _(by Chris Breuer)_ ([stacksjs/stacks#3383](https://github.com/stacksjs/stacks/issues/3383))
+- **docs**: use the config keys bunpress actually has ([ef15b92](https://github.com/stacksjs/gitit/commit/ef15b92)) _(by Chris)_
+
+## 🔧 Chores
+
+- run bun-git-hooks and @stacksjs/logsmith, not the unrelated npm 'git-hooks' and 'logsmith' ([70639e0](https://github.com/stacksjs/gitit/commit/70639e0)) _(by Chris)_
+- release through @stacksjs/bumpx, not the unrelated npm 'bumpx' ([b60b98e](https://github.com/stacksjs/gitit/commit/b60b98e)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/gitit/compare/v0.2.5...v0.2.6)
 
 ## 🐛 Bug Fixes
