@@ -1,3 +1,9 @@
+[Compare changes](https://github.com/stacksjs/gitit/compare/v0.2.7...v0.2.8)
+
+## Contributors
+
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/gitit/compare/v0.2.6...v0.2.7)
 
 ## 🐛 Bug Fixes
